@@ -88,9 +88,11 @@ def scan(save):
             "banks_located": len({b["pos"] for b in banks})}
 
 
-def sources_report(save, player, refs=()):
-    """Combination artifacts: what the player owns, what is missing and every known source of each
-    missing part, with the distance from the reference heroes."""
+def analyze(save, player, refs=()):
+    """Everything about the player's combination artifacts: for each combination who carries it
+    (None unless assembled) and, per part, who holds it or where it can be got as
+    [(part, holders, [(kind, text)])]; kind is enemy, market, bank or onmap. Plus the scanned
+    sources, the reference heroes and what every hero carries."""
     game = save.game
     mine = [h for h in save.heroes if h["owner"] == player]
     inv = {h["name"]: [game.artifact_name(r) for _s, r in save.artifacts(h)] for h in save.heroes if h["owner"] != 255}
@@ -109,41 +111,60 @@ def sources_report(save, player, refs=()):
         return ", ".join("%s %st" % (n, d) if d is not None else "%s -" % n for n, h in zip(names, ref)
                          for d in [dist(pos(h), p, L)])
 
-    done = sorted("%s (%s)" % (c, worn_by[c]) for c in game.combos if c in worn_by)
-    ready, partial = [], []
+    combos = {}
     for combo, parts in sorted(game.combos.items()):
-        if combo in worn_by:
+        rows = []
+        for p in parts:
+            holders = [h["name"] for h in mine if p in inv[h["name"]]]
+            src = []
+            if not holders:
+                for h in save.heroes:
+                    if h["owner"] != 255 and h["owner"] != player and p in inv[h["name"]]:
+                        src.append(("enemy", "enemy %s %s L%d %dk %s: %s" % (
+                            COLORS[h["owner"]], h["name"], h["level"], game.army_value(h["army"]) // 1000, at(pos(h)), away(pos(h)))))
+                for mpos, stock in S["markets"]:
+                    if p in stock:
+                        src.append(("market", "market %s: %s" % (at(mpos), away(mpos)) if mpos else "market (position unknown)"))
+                seen = set()
+                for b in S["banks"]:
+                    if p in b["arts"] and not b["cleared"] and b["pos"] not in seen:
+                        seen.add(b["pos"])
+                        src.append(("bank", "bank %s guards %s: %s" % (
+                            at(b["pos"]), "+".join("%s x%d" % g for g in b["guards"]), away(b["pos"]))))
+                for name, op in S["onmap"]:
+                    if name == p:
+                        src.append(("onmap", "on map %s: %s" % (at(op), away(op))))
+            rows.append((p, holders, src))
+        combos[combo] = {"carrier": worn_by.get(combo), "parts": rows}
+    return {"player": player, "combos": combos, "scan": S, "refs": names, "heroes": len(mine),
+            "items": sum(pool.values()), "carried": {n: set(v) for n, v in inv.items()}}
+
+
+def sources_report(save, player, refs=()):
+    """Combination artifacts: what the player owns, what is missing and every known source of each
+    missing part, with the distance from the reference heroes."""
+    A = analyze(save, player, refs)
+    S = A["scan"]
+    carrier = {c: i["carrier"] for c, i in A["combos"].items()}
+    done = sorted("%s (%s)" % (c, carrier[c]) for c in save.game.combos if carrier.get(c))
+    ready, partial = [], []
+    for combo, info in A["combos"].items():
+        if info["carrier"]:
             continue
-        miss = [p for p in parts if pool[p] == 0]
-        have = [(p, [h["name"] for h in mine if p in inv[h["name"]]]) for p in parts if pool[p]]
+        have = [(p, holders) for p, holders, _src in info["parts"] if holders]
+        miss = [(p, src) for p, holders, src in info["parts"] if not holders]
         if not miss:
             ready.append("%s: %s" % (combo, "; ".join("%s(%s)" % (p, ",".join(hs)) for p, hs in have)))
             continue
-        lines = ["%s: have %d/%d - %s" % (combo, len(have), len(parts),
+        lines = ["%s: have %d/%d - %s" % (combo, len(have), len(info["parts"]),
                                            "; ".join("%s(%s)" % (p, ",".join(hs)) for p, hs in have) or "no parts")]
-        for p in miss:
-            src = []
-            for h in save.heroes:
-                if h["owner"] != 255 and h["owner"] != player and p in inv[h["name"]]:
-                    src.append("enemy %s %s L%d %dk %s: %s" % (
-                        COLORS[h["owner"]], h["name"], h["level"], game.army_value(h["army"]) // 1000, at(pos(h)), away(pos(h))))
-            for mpos, stock in S["markets"]:
-                if p in stock:
-                    src.append("market %s: %s" % (at(mpos), away(mpos)) if mpos else "market (position unknown)")
-            seen = set()
-            for b in S["banks"]:
-                if p in b["arts"] and not b["cleared"] and b["pos"] not in seen:
-                    seen.add(b["pos"])
-                    src.append("bank %s guards %s: %s" % (at(b["pos"]), "+".join("%s x%d" % g for g in b["guards"]), away(b["pos"])))
-            for name, op in S["onmap"]:
-                if name == p:
-                    src.append("on map %s: %s" % (at(op), away(op)))
-            lines.append("   MISSING %-28s -> %s" % (p, " | ".join(src) or "no known source"))
+        for p, src in miss:
+            lines.append("   MISSING %-28s -> %s" % (p, " | ".join(text for _kind, text in src) or "no known source"))
         partial.append("\n".join(lines))
-    out = ["== ARTIFACTS of %s: %d heroes, %d items" % (COLORS[player], len(mine), sum(pool.values())),
+    out = ["== ARTIFACTS of %s: %d heroes, %d items" % (COLORS[A["player"]], A["heroes"], A["items"]),
            "   markets %d, banks located %d/%d, artifacts on map %d (on-map detection is INFERRED: confirm in game)" % (
                len(S["markets"]), S["banks_located"], S["bank_records"], len(S["onmap"])),
-           "   distances from: %s" % ", ".join(names),
+           "   distances from: %s" % ", ".join(A["refs"]),
            "\n== COMBINATIONS already assembled: %d%s" % (len(done), ": " + ", ".join(done) if done else ""),
            "\n== COMBINATIONS ready to assemble: %d" % len(ready)]
     out += ["   " + r for r in ready]

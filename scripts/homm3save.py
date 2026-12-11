@@ -101,6 +101,14 @@ def main(argv=None):
         if name == "sources":
             p.add_argument("--refs", help="heroes the distances are measured from, e.g. Ranloo,Vidomina (default: two strongest)")
     sub.add_parser("find", help="locate saves on this machine")
+    p = sub.add_parser("pics", help="pictures: where the missing parts are, the sets with icons, hero inventories")
+    p.add_argument("save")
+    p.add_argument("--player", type=int, help="colour 0-7 (default: the human player whose turn it is)")
+    p.add_argument("--hero", help="inventory sheet for these heroes only (default: all heroes of the player)")
+    p.add_argument("--what", dest="kinds", help="comma list of where, parts, gear, gallery (default: where, parts, gear)")
+    p.add_argument("--out", help="output directory (default: pics_<save name>/ in the current directory)")
+    p.add_argument("--game-dir", help="game folder with Data/H3ab_bmp.lod for the icons (default: found automatically)")
+    p.add_argument("--lang", choices=("en", "ru"), default="en", help="wording of the labels")
     e = sub.add_parser("edit", help="write a modified copy").add_subparsers(dest="what", required=True)
     p = e.add_parser("army", help="set the size of every army slot")
     g = p.add_mutually_exclusive_group(required=True)
@@ -138,6 +146,26 @@ def main(argv=None):
     elif a.cmd == "sources":
         refs = [r.strip() for r in a.refs.split(",")] if a.refs else []
         print(sources_report(save, player_of(save, a.player), refs))
+    elif a.cmd == "pics":
+        from homm3save import pics
+        if pics.Image is None:
+            raise SystemExit("pictures need Pillow: pip install Pillow")
+        player = player_of(save, a.player)
+        kinds = [w.strip() for w in a.kinds.split(",")] if a.kinds else ["where", "parts", "gear"]
+        folders = [a.game_dir] if a.game_dir else locate.game_dirs()
+        icons = None
+        if folders and os.path.isfile(os.path.join(folders[0], "Data", "H3ab_bmp.lod")):
+            icons = pics.Icons(folders[0])
+        heroes = [save.hero(n.strip()) for n in a.hero.split(",")] if a.hero else sorted(
+            (h for h in save.heroes if h["owner"] == player), key=lambda h: -save.game.army_value(h["army"]))
+        out_dir = a.out or "pics_" + os.path.splitext(os.path.basename(save.path))[0]
+        made = pics.make(save, kinds, out_dir, player, heroes, icons, a.lang)
+        for kind, path in made.items():
+            print("%-8s %s" % (kind, path))
+        if not icons:
+            print("no game folder with Data/H3ab_bmp.lod found: icons are placeholders (pass --game-dir)")
+        if "parts" in kinds and "parts" not in made:
+            print("parts: nothing to show, every combination is assembled")
     else:
         tag = a.what
         dst, bak = output_path(save.path, a.out, a.in_place, tag)

@@ -1,7 +1,7 @@
 # Workflows
 
-Commands are run from the skill directory: `python3 scripts/homm3save.py <command>`.
-A parse takes 2 to 5 seconds per save; every edit parses the source and the result.
+Commands are run as `python3 <skill>/scripts/homm3save.py <command>`, `<skill>` being the
+directory of the skill. A parse takes 2 to 5 seconds per save; every edit parses the source and the result.
 
 ## Where the saves are
 
@@ -45,6 +45,29 @@ holding them), missing parts with every source found: enemy heroes (colour, name
 value, position), Black Markets, creature banks with their guards, artifacts still on the map.
 Distances come from the two strongest heroes by default. On-map artifacts, the market-to-object
 pairing and obelisk flags are inferred: recommend confirming them in the game.
+
+## "Show me pictures"
+
+```sh
+python3 <skill>/scripts/homm3save.py pics SAVE --lang ru              # where, parts, gear
+python3 <skill>/scripts/homm3save.py pics SAVE --what gallery --out shots
+python3 <skill>/scripts/homm3save.py pics SAVE --hero Thunar,Vidomina
+```
+
+The files land in `pics_<save name>/` of the current directory (or in `--out`). Put them in the
+reply with `<img src="pics_AUTOSAVE/where.png" alt="...">`. Needs Pillow.
+
+- `where.png`: both map levels with towns, every hero (army value; for enemies the number of
+  needed parts carried), artifacts on the ground (large when needed), Black Markets and the
+  creature banks that keep a needed part.
+- `parts.png`: one block per combination that is not assembled: every part with its icon, green
+  frame when owned (by whom), red frame with the kinds of sources otherwise.
+- `gear.png`: a card per hero: the worn slots laid out like the game's inventory (cells shaded
+  green are held by a combination) and the 64 backpack cells.
+- `gallery.png`: every icon with id and name, to tell one from another.
+
+Icons are read from the game folder at run time. Without a game folder (the command says so)
+and for HotA's own artifacts and combinations the picture uses tiles with initials.
 
 ## "Raise the units to N"
 

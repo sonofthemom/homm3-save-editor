@@ -100,6 +100,13 @@ def check(path):
         assert all(b in worn for b in BUILDS["dragon"]), "build not worn after re-parse"
         assert fresh.hero(H["name"])["mana_left"] == fresh.hero(H["name"])["knowledge"] * 10, "mana not refilled"
         notes.append("gear: %s %s -> %s, mana %d" % (H["name"], rep["stats0"], rep["stats"], rep["mana"]))
+
+        # ---- pictures without icons (needs Pillow): they must build
+        from homm3save import pics
+        if pics.Image is not None:
+            built = [im for im in (pics.where_map(save, player), pics.parts_sheet(save, player), pics.gear_sheet(save, mine[:2])) if im is not None]
+            assert built and all(im.width > 100 and im.height > 100 for im in built), "pictures not built"
+            notes.append("pictures: %d built" % len(built))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     return "; ".join(notes) + " [%.1fs]" % (time.time() - t0)

@@ -10,11 +10,12 @@ projects; their names, ids and numbers are kept, their code is not included.
 | [h3mtxt](https://github.com/alexanderbelous/h3mtxt) by Alexander Belous | names of the map object classes | `objects.json` |
 
 Artifact bonuses and spell schools were computed from the game's own text tables
-(`ARTRAITS.TXT`, `SPTRAITS.TXT`) of Horn of the Abyss 1.8.1. No game files are included.
+(`ARTRAITS.TXT`, `SPTRAITS.TXT`) of Horn of the Abyss 1.8.1. No game files are included. The
+pictures under `docs/` were rendered by the skill from a save and show artifact icons read from
+a local game installation at run time.
 
 ## h3sed
 
-```
 The MIT License
 
 Copyright (c) 2020 by Erki Suurjaak

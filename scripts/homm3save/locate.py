@@ -92,3 +92,17 @@ def report():
     if len(saves) > 40:
         L.append("  ... %d more" % (len(saves) - 40))
     return "\n".join(L)
+
+
+def game_dirs():
+    """Folders of Heroes 3 / HotA installations, they contain Data/H3ab_bmp.lod: a running game first."""
+    found = [d for d in running_game_dirs() if os.path.isfile(os.path.join(d, "Data", "H3ab_bmp.lod"))]
+    if found:
+        return sorted(set(found))
+    for root in candidate_roots():
+        for folder, dirs, files in os.walk(root):
+            deep = folder[len(root):].count(os.sep) >= 4
+            dirs[:] = [] if deep else [d for d in dirs if d.lower() != "windows"]
+            if "H3ab_bmp.lod" in files and os.path.basename(folder).lower() == "data":
+                found.append(os.path.dirname(folder))
+    return sorted(set(found))

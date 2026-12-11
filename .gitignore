@@ -3,3 +3,4 @@ __pycache__/
 *.GM[0-9]
 *.gm[0-9]
 *.bak.*
+pics_*/
