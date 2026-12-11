@@ -1,0 +1,2170 @@
+[
+ {
+  "code": 0,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Mage Guild, level 1",
+  "type": "mageGuild1"
+ },
+ {
+  "code": 1,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Mage Guild, level 2",
+  "type": "mageGuild2"
+ },
+ {
+  "code": 2,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Mage Guild, level 3",
+  "type": "mageGuild3"
+ },
+ {
+  "code": 3,
+  "except": [
+   "Stronghold",
+   "Fortress"
+  ],
+  "faction": null,
+  "gold": 0,
+  "name": "Mage Guild, level 4",
+  "type": "mageGuild4"
+ },
+ {
+  "code": 4,
+  "except": [
+   "Castle",
+   "Cove",
+   "Bulwark",
+   "Stronghold",
+   "Fortress"
+  ],
+  "faction": null,
+  "gold": 0,
+  "name": "Mage Guild, level 5",
+  "type": "mageGuild5"
+ },
+ {
+  "code": 5,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Tavern",
+  "type": "tavern"
+ },
+ {
+  "code": 6,
+  "except": [
+   "Rampart",
+   "Tower",
+   "Inferno",
+   "Dungeon",
+   "Stronghold",
+   "Factory"
+  ],
+  "faction": null,
+  "gold": 0,
+  "name": "Shipyard",
+  "type": "shipyard"
+ },
+ {
+  "code": 7,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Fort",
+  "type": "fort"
+ },
+ {
+  "code": 8,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Citadel",
+  "type": "citadel"
+ },
+ {
+  "code": 9,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Castle",
+  "type": "castle"
+ },
+ {
+  "code": 10,
+  "except": [],
+  "faction": null,
+  "gold": 500,
+  "name": "Village Hall",
+  "type": "villageHall"
+ },
+ {
+  "code": 11,
+  "except": [],
+  "faction": null,
+  "gold": 1000,
+  "name": "Town Hall",
+  "type": "townHall"
+ },
+ {
+  "code": 14,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Marketplace",
+  "type": "marketplace"
+ },
+ {
+  "code": 16,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Blacksmith",
+  "type": "blacksmith"
+ },
+ {
+  "code": 12,
+  "except": [],
+  "faction": null,
+  "gold": 2000,
+  "name": "City Hall",
+  "type": "cityHall"
+ },
+ {
+  "code": 13,
+  "except": [],
+  "faction": null,
+  "gold": 4000,
+  "name": "Capitol",
+  "type": "capitol"
+ },
+ {
+  "code": 15,
+  "except": [],
+  "faction": null,
+  "gold": 0,
+  "name": "Resource Silo",
+  "type": "resourceSilo"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Lighthouse",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Guardhouse",
+  "type": "dwelling1"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Barracks",
+  "type": "dwelling4"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Griffin Tower",
+  "type": "dwelling3"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Griffin Bastion",
+  "type": "horde1"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Griffin Tower",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Griffin Bastion",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Stables",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Brotherhood of the Sword",
+  "type": "special3"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Colossus",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Archers' Tower",
+  "type": "dwelling2"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Monastery",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Training Grounds",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Portal of Glory",
+  "type": "dwelling7"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Guardhouse",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Archers' Tower",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Barracks",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Monastery",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Training Grounds",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Castle",
+  "gold": 0,
+  "name": "Upg. Portal of Glory",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Mystic Pond",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Centaur Stables",
+  "type": "dwelling1"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Dwarf Cottage",
+  "type": "dwelling2"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Miners' Guild",
+  "type": "horde1"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Dwarf Cottage",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Miners' Guild",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Fountain of Fortune",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Treasury",
+  "type": "special3"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Homestead",
+  "type": "dwelling3"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Dendroid Arches",
+  "type": "dwelling5"
+ },
+ {
+  "code": 24,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Dendroid Saplings",
+  "type": "horde2"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Dendroid Arches",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 25,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Dendroid Saplings",
+  "type": "upgradedHorde2"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Spirit Guardian",
+  "type": "grail"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Enchanted Spring",
+  "type": "dwelling4"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Unicorn Glade",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Dragon Cliffs",
+  "type": "dwelling7"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Centaur Stables",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Homestead",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Enchanted Spring",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Unicorn Glade",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Rampart",
+  "gold": 0,
+  "name": "Upg. Dragon Cliffs",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Artifact Merchants",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Workshop",
+  "type": "dwelling1"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Parapet",
+  "type": "dwelling2"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Sculptor's Wings",
+  "type": "horde1"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Parapet",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Sculptor's Wings",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Lookout Tower",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Library",
+  "type": "special3"
+ },
+ {
+  "code": 23,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Wall of Knowledge",
+  "type": "special4"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Skyship",
+  "type": "grail"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Golem Factory",
+  "type": "dwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Mage Tower",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Altar of Wishes",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Golden Pavilion",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Cloud Temple",
+  "type": "dwelling7"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Workshop",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Golem Factory",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Mage Tower",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Altar of Wishes",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Golden Pavilion",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Tower",
+  "gold": 0,
+  "name": "Upg. Cloud Temple",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Imp Crucible",
+  "type": "dwelling1"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Birthing Pool",
+  "type": "horde1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Imp Crucible",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Birthing Pool",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Brimstone Stormclouds",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Castle Gate",
+  "type": "special3"
+ },
+ {
+  "code": 23,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Order of Fire",
+  "type": "special4"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Kennels",
+  "type": "dwelling3"
+ },
+ {
+  "code": 24,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Cages",
+  "type": "horde2"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Kennels",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 25,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Cages",
+  "type": "upgradedHorde2"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Deity of Fire",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Hall of Sins",
+  "type": "dwelling2"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Demon Gate",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Hell Hole",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Fire Lake",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Forsaken Palace",
+  "type": "dwelling7"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Hall of Sins",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Demon Gate",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Hell Hole",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Fire Lake",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Inferno",
+  "gold": 0,
+  "name": "Upg. Forsaken Palace",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Cover of Darkness",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Cursed Temple",
+  "type": "dwelling1"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Skeleton Transformer",
+  "type": "special3"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Unearthed Graves",
+  "type": "horde1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Cursed Temple",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Unearthed Graves",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Necromancy Amplifier",
+  "type": "special2"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Soul Prison",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Graveyard",
+  "type": "dwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Tomb of Souls",
+  "type": "dwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Estate",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Mausoleum",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Hall of Darkness",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Dragon Vault",
+  "type": "dwelling7"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Graveyard",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Tomb of Souls",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Estate",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Mausoleum",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Hall of Darkness",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Necropolis",
+  "gold": 0,
+  "name": "Upg. Dragon Vault",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Artifact Merchants",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Warren",
+  "type": "dwelling1"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Mushroom Rings",
+  "type": "horde1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Warren",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Mushroom Rings",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Mana Vortex",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Portal of Summoning",
+  "type": "special3"
+ },
+ {
+  "code": 23,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Battle Scholar Academy",
+  "type": "special4"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Guardian of Earth",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Harpy Loft",
+  "type": "dwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Pillar of Eyes",
+  "type": "dwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Chapel of Stilled Voices",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Labyrinth",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Manticore Lair",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Dragon Cave",
+  "type": "dwelling7"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Harpy Loft",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Pillar of Eyes",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Chapel of Stilled Voices",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Labyrinth",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Manticore Lair",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Dungeon",
+  "gold": 0,
+  "name": "Upg. Dragon Cave",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Escape Tunnel",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Goblin Barracks",
+  "type": "dwelling1"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Mess Hall",
+  "type": "horde1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Goblin Barracks",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Mess Hall",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Freelancer's Guild",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Ballista Yard",
+  "type": "special3"
+ },
+ {
+  "code": 23,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Hall of Valhalla",
+  "type": "special4"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Warlords' Monument",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Wolf Pen",
+  "type": "dwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Orc Tower",
+  "type": "dwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Ogre Fort",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Cliff Nest",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Cyclops Cave",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Behemoth Lair",
+  "type": "dwelling7"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Wolf Pen",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Orc Tower",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Ogre Fort",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Cliff Nest",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Cyclops Cave",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Stronghold",
+  "gold": 0,
+  "name": "Upg. Behemoth Lair",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Glyphs of Fear",
+  "type": "special2"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Captain's Quarters",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Gnoll Hut",
+  "type": "dwelling1"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Cage of Warlords",
+  "type": "horde1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Gnoll Hut",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Cage of Warlords",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Blood Obelisk",
+  "type": "special3"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Carnivorous Plant",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Lizard Den",
+  "type": "dwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Serpent Fly Hive",
+  "type": "dwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Basilisk Pit",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Gorgon Lair",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Wyvern Nest",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Hydra Pond",
+  "type": "dwelling7"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Lizard Den",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Serpent Fly Hive",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Basilisk Pit",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Gorgon Lair",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Wyvern Nest",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Fortress",
+  "gold": 0,
+  "name": "Upg. Hydra Pond",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Artifact Merchants",
+  "type": "special1"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Magic Lantern",
+  "type": "dwelling1"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Garden of Life",
+  "type": "horde1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Magic Lantern",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Garden of Life",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Magic University",
+  "type": "special2"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Aurora Borealis",
+  "type": "grail"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Altar of Air",
+  "type": "dwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Altar of Water",
+  "type": "dwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Altar of Fire",
+  "type": "dwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Altar of Earth",
+  "type": "dwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Altar of Thought",
+  "type": "dwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Pyre",
+  "type": "dwelling7"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Altar of Air",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Altar of Water",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Altar of Fire",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Altar of Earth",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Altar of Thought",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Pyre",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 24,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Vault of Ashes",
+  "type": "horde2"
+ },
+ {
+  "code": 25,
+  "except": [],
+  "faction": "Conflux",
+  "gold": 0,
+  "name": "Upg. Vault of Ashes",
+  "type": "upgradedHorde2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Thieves' Guild",
+  "type": "special3"
+ },
+ {
+  "code": 23,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Grotto",
+  "type": "special4"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Lodestar",
+  "type": "grail"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Nymph Waterfall",
+  "type": "dwelling1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Nymph Waterfall",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Shack",
+  "type": "dwelling2"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Shack",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Pub",
+  "type": "horde1"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Frigate",
+  "type": "dwelling3"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Frigate",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Gunpowder Warehouse",
+  "type": "special2"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Nest",
+  "type": "dwelling4"
+ },
+ {
+  "code": 24,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Roost",
+  "type": "horde2"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Nest",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Pub",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 25,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Roost",
+  "type": "upgradedHorde2"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Tower of the Seas",
+  "type": "dwelling5"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Tower of the Seas",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Nix Fort",
+  "type": "dwelling6"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Nix Fort",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Maelstrom",
+  "type": "dwelling7"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Cove",
+  "gold": 0,
+  "name": "Upg. Maelstrom",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Bank",
+  "type": "special2"
+ },
+ {
+  "code": 6,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Mana Generator",
+  "type": "manaGenerator"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Artifact Merchants",
+  "type": "special1"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Lightning Rod",
+  "type": "grail"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Halfling Adobe",
+  "type": "dwelling1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Halfling Adobe",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Foundry",
+  "type": "dwelling2"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Foundry",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Ranch",
+  "type": "dwelling3"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Ranch",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Pen",
+  "type": "horde1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Pen",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Manufactory",
+  "type": "dwelling4"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Manufactory",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Catacombs",
+  "type": "dwelling5"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Catacombs",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Watchtower",
+  "type": "dwelling6"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Watchtower",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Serpentarium",
+  "type": "dwelling7"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Serpentarium",
+  "type": "upgradedDwelling7"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Gantry",
+  "type": "special3"
+ },
+ {
+  "code": 23,
+  "except": [],
+  "faction": "Factory",
+  "gold": 0,
+  "name": "Upg. Gantry",
+  "type": "special4"
+ },
+ {
+  "code": 17,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Fair",
+  "type": "special1"
+ },
+ {
+  "code": 21,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Sieidi of the Runes",
+  "type": "special2"
+ },
+ {
+  "code": 22,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Altar of the Runes",
+  "type": "special3"
+ },
+ {
+  "code": 26,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Spirits of the Forebears",
+  "type": "grail"
+ },
+ {
+  "code": 30,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Colliery",
+  "type": "dwelling1"
+ },
+ {
+  "code": 37,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Colliery",
+  "type": "upgradedDwelling1"
+ },
+ {
+  "code": 31,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Frigid Spur",
+  "type": "dwelling2"
+ },
+ {
+  "code": 38,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Frigid Spur",
+  "type": "upgradedDwelling2"
+ },
+ {
+  "code": 32,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Hall of the Bold",
+  "type": "dwelling3"
+ },
+ {
+  "code": 39,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Hall of the Bold",
+  "type": "upgradedDwelling3"
+ },
+ {
+  "code": 33,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Mountain Embassy",
+  "type": "dwelling4"
+ },
+ {
+  "code": 40,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Mountain Embassy",
+  "type": "upgradedDwelling4"
+ },
+ {
+  "code": 34,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Shaman Fane",
+  "type": "dwelling5"
+ },
+ {
+  "code": 41,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Shaman Fane",
+  "type": "upgradedDwelling5"
+ },
+ {
+  "code": 35,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Mammoth Stalls",
+  "type": "dwelling6"
+ },
+ {
+  "code": 42,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Mammoth Stalls",
+  "type": "upgradedDwelling6"
+ },
+ {
+  "code": 18,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Hay Bins",
+  "type": "horde1"
+ },
+ {
+  "code": 19,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Hay Bins",
+  "type": "upgradedHorde1"
+ },
+ {
+  "code": 36,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Frosthome",
+  "type": "dwelling7"
+ },
+ {
+  "code": 43,
+  "except": [],
+  "faction": "Bulwark",
+  "gold": 0,
+  "name": "Upg. Frosthome",
+  "type": "upgradedDwelling7"
+ }
+]

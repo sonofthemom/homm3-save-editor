@@ -1,0 +1,518 @@
+{
+ "Age": {
+  "id": 75,
+  "level": 5,
+  "school": []
+ },
+ "Air Elemental": {
+  "id": 69,
+  "level": 5,
+  "school": [
+   "air"
+  ]
+ },
+ "Air Shield": {
+  "id": 28,
+  "level": 3,
+  "school": [
+   "air"
+  ]
+ },
+ "Animate Dead": {
+  "id": 39,
+  "level": 3,
+  "school": [
+   "earth"
+  ]
+ },
+ "Anti-Magic": {
+  "id": 34,
+  "level": 3,
+  "school": [
+   "earth"
+  ]
+ },
+ "Armageddon": {
+  "id": 26,
+  "level": 4,
+  "school": [
+   "fire"
+  ]
+ },
+ "Berserk": {
+  "id": 59,
+  "level": 4,
+  "school": [
+   "fire"
+  ]
+ },
+ "Bless": {
+  "id": 41,
+  "level": 1,
+  "school": [
+   "water"
+  ]
+ },
+ "Blind": {
+  "id": 62,
+  "level": 2,
+  "school": [
+   "fire"
+  ]
+ },
+ "Bloodlust": {
+  "id": 43,
+  "level": 1,
+  "school": [
+   "fire"
+  ]
+ },
+ "Chain Lightning": {
+  "id": 19,
+  "level": 4,
+  "school": [
+   "air"
+  ]
+ },
+ "Clone": {
+  "id": 65,
+  "level": 4,
+  "school": [
+   "water"
+  ]
+ },
+ "Counterstrike": {
+  "id": 58,
+  "level": 4,
+  "school": [
+   "air"
+  ]
+ },
+ "Cure": {
+  "id": 37,
+  "level": 1,
+  "school": [
+   "water"
+  ]
+ },
+ "Curse": {
+  "id": 42,
+  "level": 1,
+  "school": [
+   "fire"
+  ]
+ },
+ "Death Ripple": {
+  "id": 24,
+  "level": 2,
+  "school": [
+   "earth"
+  ]
+ },
+ "Destroy Undead": {
+  "id": 25,
+  "level": 3,
+  "school": [
+   "air"
+  ]
+ },
+ "Dimension Door": {
+  "id": 8,
+  "level": 5,
+  "school": [
+   "air"
+  ]
+ },
+ "Disease": {
+  "id": 73,
+  "level": 2,
+  "school": []
+ },
+ "Disguise": {
+  "id": 4,
+  "level": 2,
+  "school": [
+   "air"
+  ]
+ },
+ "Dispel": {
+  "id": 35,
+  "level": 1,
+  "school": [
+   "water"
+  ]
+ },
+ "Disrupting Ray": {
+  "id": 47,
+  "level": 2,
+  "school": [
+   "air"
+  ]
+ },
+ "Earth Elemental": {
+  "id": 67,
+  "level": 5,
+  "school": [
+   "earth"
+  ]
+ },
+ "Earthquake": {
+  "id": 14,
+  "level": 3,
+  "school": [
+   "earth"
+  ]
+ },
+ "Fire Elemental": {
+  "id": 66,
+  "level": 5,
+  "school": [
+   "fire"
+  ]
+ },
+ "Fire Shield": {
+  "id": 29,
+  "level": 4,
+  "school": [
+   "fire"
+  ]
+ },
+ "Fire Wall": {
+  "id": 13,
+  "level": 2,
+  "school": [
+   "fire"
+  ]
+ },
+ "Fireball": {
+  "id": 21,
+  "level": 3,
+  "school": [
+   "fire"
+  ]
+ },
+ "Fly": {
+  "id": 6,
+  "level": 5,
+  "school": [
+   "air"
+  ]
+ },
+ "Force Field": {
+  "id": 12,
+  "level": 3,
+  "school": [
+   "earth"
+  ]
+ },
+ "Forgetfulness": {
+  "id": 61,
+  "level": 3,
+  "school": [
+   "water"
+  ]
+ },
+ "Fortune": {
+  "id": 51,
+  "level": 2,
+  "school": [
+   "air"
+  ]
+ },
+ "Frenzy": {
+  "id": 56,
+  "level": 4,
+  "school": [
+   "fire"
+  ]
+ },
+ "Frost Ring": {
+  "id": 20,
+  "level": 3,
+  "school": [
+   "water"
+  ]
+ },
+ "Haste": {
+  "id": 53,
+  "level": 1,
+  "school": [
+   "air"
+  ]
+ },
+ "Hypnotize": {
+  "id": 60,
+  "level": 3,
+  "school": [
+   "air"
+  ]
+ },
+ "Ice Bolt": {
+  "id": 16,
+  "level": 2,
+  "school": [
+   "water"
+  ]
+ },
+ "Implosion": {
+  "id": 18,
+  "level": 5,
+  "school": [
+   "earth"
+  ]
+ },
+ "Inferno": {
+  "id": 22,
+  "level": 4,
+  "school": [
+   "fire"
+  ]
+ },
+ "Land Mine": {
+  "id": 11,
+  "level": 3,
+  "school": [
+   "fire"
+  ]
+ },
+ "Lightning Bolt": {
+  "id": 17,
+  "level": 2,
+  "school": [
+   "air"
+  ]
+ },
+ "Magic Arrow": {
+  "id": 15,
+  "level": 1,
+  "school": [
+   "earth",
+   "water",
+   "fire",
+   "air"
+  ]
+ },
+ "Magic Mirror": {
+  "id": 36,
+  "level": 5,
+  "school": [
+   "air"
+  ]
+ },
+ "Meteor Shower": {
+  "id": 23,
+  "level": 4,
+  "school": [
+   "earth"
+  ]
+ },
+ "Mirth": {
+  "id": 49,
+  "level": 3,
+  "school": [
+   "water"
+  ]
+ },
+ "Misfortune": {
+  "id": 52,
+  "level": 3,
+  "school": [
+   "fire"
+  ]
+ },
+ "Paralyze": {
+  "id": 74,
+  "level": 4,
+  "school": []
+ },
+ "Prayer": {
+  "id": 48,
+  "level": 4,
+  "school": [
+   "water"
+  ]
+ },
+ "Precision": {
+  "id": 44,
+  "level": 2,
+  "school": [
+   "air"
+  ]
+ },
+ "Prot. from Earth": {
+  "id": 33,
+  "level": 3,
+  "school": [
+   "earth"
+  ]
+ },
+ "Prot. from Water": {
+  "id": 32,
+  "level": 1,
+  "school": [
+   "water"
+  ]
+ },
+ "Protection from Air": {
+  "id": 30,
+  "level": 2,
+  "school": [
+   "air"
+  ]
+ },
+ "Protection from Fire": {
+  "id": 31,
+  "level": 1,
+  "school": [
+   "fire"
+  ]
+ },
+ "Quicksand": {
+  "id": 10,
+  "level": 2,
+  "school": [
+   "earth"
+  ]
+ },
+ "Remove Obstacle": {
+  "id": 64,
+  "level": 2,
+  "school": [
+   "water"
+  ]
+ },
+ "Resurrection": {
+  "id": 38,
+  "level": 4,
+  "school": [
+   "earth"
+  ]
+ },
+ "Sacrifice": {
+  "id": 40,
+  "level": 5,
+  "school": [
+   "fire"
+  ]
+ },
+ "Scuttle Boat": {
+  "id": 1,
+  "level": 2,
+  "school": [
+   "water"
+  ]
+ },
+ "Shield": {
+  "id": 27,
+  "level": 1,
+  "school": [
+   "earth"
+  ]
+ },
+ "Slayer": {
+  "id": 55,
+  "level": 4,
+  "school": [
+   "fire"
+  ]
+ },
+ "Slow": {
+  "id": 54,
+  "level": 1,
+  "school": [
+   "earth"
+  ]
+ },
+ "Sorrow": {
+  "id": 50,
+  "level": 4,
+  "school": [
+   "earth"
+  ]
+ },
+ "Stone Gaze": {
+  "id": 70,
+  "level": 3,
+  "school": []
+ },
+ "Stone Skin": {
+  "id": 46,
+  "level": 1,
+  "school": [
+   "earth"
+  ]
+ },
+ "Summon Boat": {
+  "id": 0,
+  "level": 1,
+  "school": [
+   "water"
+  ]
+ },
+ "Teleport": {
+  "id": 63,
+  "level": 3,
+  "school": [
+   "water"
+  ]
+ },
+ "Titan's Lightning Bolt": {
+  "id": 57,
+  "level": 5,
+  "school": [
+   "air"
+  ]
+ },
+ "Town Portal": {
+  "id": 9,
+  "level": 4,
+  "school": [
+   "earth"
+  ]
+ },
+ "View Air": {
+  "id": 5,
+  "level": 1,
+  "school": [
+   "air"
+  ]
+ },
+ "View Earth": {
+  "id": 3,
+  "level": 1,
+  "school": [
+   "earth"
+  ]
+ },
+ "Visions": {
+  "id": 2,
+  "level": 2,
+  "school": [
+   "earth",
+   "water",
+   "fire",
+   "air"
+  ]
+ },
+ "Water Elemental": {
+  "id": 68,
+  "level": 5,
+  "school": [
+   "water"
+  ]
+ },
+ "Water Walk": {
+  "id": 7,
+  "level": 4,
+  "school": [
+   "water"
+  ]
+ },
+ "Weakness": {
+  "id": 45,
+  "level": 2,
+  "school": [
+   "water"
+  ]
+ }
+}

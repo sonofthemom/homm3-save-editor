@@ -1,0 +1,185 @@
+{
+ "classes": {
+  "0": {
+   "faction": "Castle",
+   "name": "Knight",
+   "type": "might"
+  },
+  "1": {
+   "faction": "Castle",
+   "name": "Cleric",
+   "type": "magic"
+  },
+  "2": {
+   "faction": "Rampart",
+   "name": "Ranger",
+   "type": "might"
+  },
+  "3": {
+   "faction": "Rampart",
+   "name": "Druid",
+   "type": "magic"
+  },
+  "4": {
+   "faction": "Tower",
+   "name": "Alchemist",
+   "type": "might"
+  },
+  "5": {
+   "faction": "Tower",
+   "name": "Wizard",
+   "type": "magic"
+  },
+  "6": {
+   "faction": "Inferno",
+   "name": "Demoniac",
+   "type": "might"
+  },
+  "7": {
+   "faction": "Inferno",
+   "name": "Heretic",
+   "type": "magic"
+  },
+  "8": {
+   "faction": "Necropolis",
+   "name": "Death Knight",
+   "type": "might"
+  },
+  "9": {
+   "faction": "Necropolis",
+   "name": "Necromancer",
+   "type": "magic"
+  },
+  "10": {
+   "faction": "Dungeon",
+   "name": "Overlord",
+   "type": "might"
+  },
+  "11": {
+   "faction": "Dungeon",
+   "name": "Warlock",
+   "type": "magic"
+  },
+  "12": {
+   "faction": "Stronghold",
+   "name": "Barbarian",
+   "type": "might"
+  },
+  "13": {
+   "faction": "Stronghold",
+   "name": "Battle Mage",
+   "type": "magic"
+  },
+  "14": {
+   "faction": "Fortress",
+   "name": "Beastmaster",
+   "type": "might"
+  },
+  "15": {
+   "faction": "Fortress",
+   "name": "Witch",
+   "type": "magic"
+  },
+  "16": {
+   "faction": "Conflux",
+   "name": "Planeswalker",
+   "type": "might"
+  },
+  "17": {
+   "faction": "Conflux",
+   "name": "Elementalist",
+   "type": "magic"
+  },
+  "18": {
+   "faction": "Cove",
+   "name": "Captain",
+   "type": "might"
+  },
+  "19": {
+   "faction": "Cove",
+   "name": "Navigator",
+   "type": "magic"
+  },
+  "20": {
+   "faction": "Factory",
+   "name": "Mercenary",
+   "type": "might"
+  },
+  "21": {
+   "faction": "Factory",
+   "name": "Artificier",
+   "type": "magic"
+  },
+  "22": {
+   "faction": "Bulwark",
+   "name": "Chieftain",
+   "type": "might"
+  },
+  "23": {
+   "faction": "Bulwark",
+   "name": "Elder",
+   "type": "magic"
+  }
+ },
+ "factions": {
+  "0": "Castle",
+  "1": "Rampart",
+  "2": "Tower",
+  "3": "Inferno",
+  "4": "Necropolis",
+  "5": "Dungeon",
+  "6": "Stronghold",
+  "7": "Fortress",
+  "8": "Conflux",
+  "9": "Cove",
+  "10": "Factory",
+  "11": "Bulwark",
+  "99": "Neutral"
+ },
+ "skills": [
+  "Pathfinding",
+  "Archery",
+  "Logistics",
+  "Scouting",
+  "Diplomacy",
+  "Navigation",
+  "Leadership",
+  "Wisdom",
+  "Mysticism",
+  "Luck",
+  "Ballistics",
+  "Eagle Eye",
+  "Necromancy",
+  "Estates",
+  "Fire Magic",
+  "Air Magic",
+  "Water Magic",
+  "Earth Magic",
+  "Scholar",
+  "Tactics",
+  "Artillery",
+  "Learning",
+  "Offense",
+  "Armorer",
+  "Intelligence",
+  "Sorcery",
+  "Resistance",
+  "First Aid",
+  "Interference",
+  "Runes"
+ ],
+ "town_types": {
+  "0": "Castle",
+  "1": "Rampart",
+  "2": "Tower",
+  "3": "Inferno",
+  "4": "Necropolis",
+  "5": "Dungeon",
+  "6": "Stronghold",
+  "7": "Fortress",
+  "8": "Conflux",
+  "9": "Cove",
+  "10": "Factory",
+  "11": "Bulwark"
+ }
+}

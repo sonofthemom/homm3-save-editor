@@ -1,0 +1,2092 @@
+{
+ "Admiral's Hat": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 136,
+  "parts": [
+   "Sea Captain's Hat",
+   "Necklace of Ocean Guidance"
+  ],
+  "slots": [
+   "helm",
+   "neck"
+  ]
+ },
+ "Ambassador's Sash": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 68,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Ammo Cart": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 5,
+  "slots": []
+ },
+ "Amulet of the Undertaker": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 54,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Angel Feather Arrows": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 62,
+  "slots": [
+   "side"
+  ]
+ },
+ "Angel Wings": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 20000,
+  "id": 72,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Angelic Alliance": {
+  "bonus": [
+   21,
+   21,
+   21,
+   21
+  ],
+  "id": 129,
+  "parts": [
+   "Sword of Judgement",
+   "Helm of Heavenly Enlightenment",
+   "Celestial Necklace of Bliss",
+   "Armor of Wonder",
+   "Lion's Shield of Courage",
+   "Sandals of the Saint"
+  ],
+  "slots": [
+   "weapon",
+   "helm",
+   "neck",
+   "armor",
+   "shield",
+   "feet"
+  ]
+ },
+ "Armageddon's Blade": {
+  "bonus": [
+   3,
+   3,
+   3,
+   6
+  ],
+  "cost": 50000,
+  "id": 128,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Armor of Wonder": {
+  "bonus": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cost": 4000,
+  "id": 31,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Armor of the Damned": {
+  "bonus": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "id": 132,
+  "parts": [
+   "Rib Cage",
+   "Skull Helmet",
+   "Blackshard of the Dead Knight",
+   "Shield of the Yawning Dead"
+  ],
+  "slots": [
+   "armor",
+   "helm",
+   "weapon",
+   "shield"
+  ]
+ },
+ "Arms of Legion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 121,
+  "slots": [
+   "side"
+  ]
+ },
+ "Badge of Courage": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 49,
+  "slots": [
+   "side"
+  ]
+ },
+ "Ballista": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1500,
+  "id": 4,
+  "slots": []
+ },
+ "Bird of Perception": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 63,
+  "slots": [
+   "side"
+  ]
+ },
+ "Blackshard of the Dead Knight": {
+  "bonus": [
+   3,
+   0,
+   0,
+   0
+  ],
+  "cost": 3000,
+  "id": 8,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Boots of Levitation": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 90,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Boots of Polarity": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 59,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Boots of Speed": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 98,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Bow of Elven Cherrywood": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 60,
+  "slots": [
+   "side"
+  ]
+ },
+ "Bow of the Sharpshooter": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 137,
+  "parts": [
+   "Bow of Elven Cherrywood",
+   "Bowstring of the Unicorn's Mane",
+   "Angel Feather Arrows"
+  ],
+  "slots": [
+   "side",
+   "side",
+   "side"
+  ]
+ },
+ "Bowstring of the Unicorn's Mane": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 4000,
+  "id": 61,
+  "slots": [
+   "side"
+  ]
+ },
+ "Breastplate of Brimstone": {
+  "bonus": [
+   0,
+   0,
+   5,
+   0
+  ],
+  "cost": 6000,
+  "id": 29,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Breastplate of Petrified Wood": {
+  "bonus": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "cost": 1000,
+  "id": 25,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Buckler of the Gnoll King": {
+  "bonus": [
+   0,
+   4,
+   0,
+   0
+  ],
+  "cost": 4000,
+  "id": 15,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Cannon": {
+  "id": 146,
+  "slots": []
+ },
+ "Cape of Conjuring": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1500,
+  "id": 78,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Cape of Silence": {
+  "id": 159,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Cape of Velocity": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 99,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Cards of Prophecy": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 47,
+  "slots": [
+   "side"
+  ]
+ },
+ "Catapult": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 3,
+  "slots": []
+ },
+ "Celestial Necklace of Bliss": {
+  "bonus": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "cost": 12000,
+  "id": 33,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Centaur's Axe": {
+  "bonus": [
+   2,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 7,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Charm of Eclipse": {
+  "id": 162,
+  "slots": [
+   "side"
+  ]
+ },
+ "Charm of Mana": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 500,
+  "id": 73,
+  "slots": [
+   "side"
+  ]
+ },
+ "Cloak of the Undead King": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 130,
+  "parts": [
+   "Vampire's Cowl",
+   "Amulet of the Undertaker",
+   "Dead Man's Boots"
+  ],
+  "slots": [
+   "cloak",
+   "neck",
+   "feet"
+  ]
+ },
+ "Clover of Fortune": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 46,
+  "slots": [
+   "side"
+  ]
+ },
+ "Collar of Conjuring": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 500,
+  "id": 76,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Cornucopia": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 140,
+  "parts": [
+   "Everpouring Vial of Mercury",
+   "Eversmoking Ring of Sulfur",
+   "Ring of Infinite Gems",
+   "Everflowing Crystal Cloak"
+  ],
+  "slots": [
+   "side",
+   "hand",
+   "hand",
+   "cloak"
+  ]
+ },
+ "Crest of Valor": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 50,
+  "slots": [
+   "side"
+  ]
+ },
+ "Crown of Dragontooth": {
+  "bonus": [
+   0,
+   0,
+   4,
+   4
+  ],
+  "cost": 8000,
+  "id": 44,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Crown of the Five Seas": {
+  "bonus": [
+   0,
+   0,
+   0,
+   6
+  ],
+  "id": 150,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Crown of the Supreme Magi": {
+  "bonus": [
+   0,
+   0,
+   0,
+   4
+  ],
+  "cost": 5000,
+  "id": 22,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Dead Man's Boots": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 56,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Demon's Horseshoe": {
+  "id": 153,
+  "slots": [
+   "side"
+  ]
+ },
+ "Diplomat's Cloak": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 141,
+  "parts": [
+   "Ambassador's Sash",
+   "Statesman's Medal",
+   "Diplomat's Ring"
+  ],
+  "slots": [
+   "cloak",
+   "neck",
+   "hand"
+  ]
+ },
+ "Diplomat's Ring": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 67,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Dragon Scale Armor": {
+  "bonus": [
+   4,
+   4,
+   0,
+   0
+  ],
+  "cost": 8000,
+  "id": 40,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Dragon Scale Shield": {
+  "bonus": [
+   3,
+   3,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 39,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Dragon Wing Tabard": {
+  "bonus": [
+   0,
+   0,
+   2,
+   2
+  ],
+  "cost": 4000,
+  "id": 42,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Dragonbone Greaves": {
+  "bonus": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "cost": 2000,
+  "id": 41,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Elixir of Life": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 131,
+  "parts": [
+   "Vial of Lifeblood",
+   "Ring of Life",
+   "Ring of Vitality"
+  ],
+  "slots": [
+   "side",
+   "hand",
+   "hand"
+  ]
+ },
+ "Emblem of Cognizance": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 3000,
+  "id": 65,
+  "slots": [
+   "side"
+  ]
+ },
+ "Endless Bag of Gold": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 7500,
+  "id": 116,
+  "slots": [
+   "side"
+  ]
+ },
+ "Endless Purse of Gold": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 117,
+  "slots": [
+   "side"
+  ]
+ },
+ "Endless Sack of Gold": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 115,
+  "slots": [
+   "side"
+  ]
+ },
+ "Equestrian's Gloves": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 3000,
+  "id": 70,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Everflowing Crystal Cloak": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 109,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Everpouring Vial of Mercury": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 111,
+  "slots": [
+   "side"
+  ]
+ },
+ "Eversmoking Ring of Sulfur": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 113,
+  "slots": [
+   "hand"
+  ]
+ },
+ "First Aid Tent": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 750,
+  "id": 6,
+  "slots": []
+ },
+ "Garniture of Interference": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 57,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Glyph of Gallantry": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 51,
+  "slots": [
+   "side"
+  ]
+ },
+ "Golden Bow": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 8000,
+  "id": 91,
+  "slots": [
+   "side"
+  ]
+ },
+ "Golden Goose": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 160,
+  "parts": [
+   "Endless Bag of Gold",
+   "Endless Purse of Gold",
+   "Endless Sack of Gold"
+  ],
+  "slots": [
+   "side",
+   "side",
+   "side"
+  ]
+ },
+ "Greater Gnoll's Flail": {
+  "bonus": [
+   4,
+   0,
+   0,
+   0
+  ],
+  "cost": 4000,
+  "id": 9,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Head of Legion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 122,
+  "slots": [
+   "side"
+  ]
+ },
+ "Hellstorm Helmet": {
+  "bonus": [
+   0,
+   0,
+   0,
+   5
+  ],
+  "cost": 6000,
+  "id": 23,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Helm of Chaos": {
+  "bonus": [
+   0,
+   0,
+   0,
+   3
+  ],
+  "cost": 4000,
+  "id": 21,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Helm of Heavenly Enlightenment": {
+  "bonus": [
+   6,
+   6,
+   6,
+   6
+  ],
+  "cost": 24000,
+  "id": 36,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Helm of the Alabaster Unicorn": {
+  "bonus": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "cost": 1000,
+  "id": 19,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Hideous Mask": {
+  "id": 155,
+  "slots": [
+   "side"
+  ]
+ },
+ "Horn of the Abyss": {
+  "id": 161,
+  "slots": [
+   "side"
+  ]
+ },
+ "Hourglass of the Evil Hour": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 85,
+  "slots": [
+   "side"
+  ]
+ },
+ "Inexhaustible Cart of Lumber": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 114,
+  "slots": [
+   "side"
+  ]
+ },
+ "Inexhaustible Cart of Ore": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 112,
+  "slots": [
+   "side"
+  ]
+ },
+ "Ironfist of the Ogre": {
+  "bonus": [
+   5,
+   5,
+   4,
+   4
+  ],
+  "id": 143,
+  "parts": [
+   "Ogre's Club of Havoc",
+   "Crown of the Supreme Magi",
+   "Tunic of the Cyclops King",
+   "Targ of the Rampaging Ogre"
+  ],
+  "slots": [
+   "weapon",
+   "helm",
+   "armor",
+   "shield"
+  ]
+ },
+ "Ladybird of Luck": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 48,
+  "slots": [
+   "side"
+  ]
+ },
+ "Legs of Legion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 118,
+  "slots": [
+   "side"
+  ]
+ },
+ "Lion's Shield of Courage": {
+  "bonus": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "cost": 16000,
+  "id": 34,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Loins of Legion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 119,
+  "slots": [
+   "side"
+  ]
+ },
+ "Mystic Orb of Mana": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1500,
+  "id": 75,
+  "slots": [
+   "side"
+  ]
+ },
+ "Necklace of Dragonteeth": {
+  "bonus": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "cost": 6000,
+  "id": 43,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Necklace of Ocean Guidance": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 71,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Necklace of Swiftness": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 97,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Ogre's Club of Havoc": {
+  "bonus": [
+   5,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 10,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Orb of Driving Rain": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 82,
+  "slots": [
+   "side"
+  ]
+ },
+ "Orb of Inhibition": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 20000,
+  "id": 126,
+  "slots": [
+   "side"
+  ]
+ },
+ "Orb of Silt": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 80,
+  "slots": [
+   "side"
+  ]
+ },
+ "Orb of Tempestuous Fire": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 81,
+  "slots": [
+   "side"
+  ]
+ },
+ "Orb of Vulnerability": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 25000,
+  "id": 93,
+  "slots": [
+   "side"
+  ]
+ },
+ "Orb of the Firmament": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 79,
+  "slots": [
+   "side"
+  ]
+ },
+ "Pendant of Courage": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 7000,
+  "id": 108,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Death": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2500,
+  "id": 104,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Dispassion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 100,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Downfall": {
+  "id": 157,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Free Will": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 105,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Holiness": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 102,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Life": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2500,
+  "id": 103,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Negativity": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 106,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Reflection": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 142,
+  "parts": [
+   "Garniture of Interference",
+   "Surcoat of Counterpoise",
+   "Boots of Polarity"
+  ],
+  "slots": [
+   "neck",
+   "cloak",
+   "feet"
+  ]
+ },
+ "Pendant of Second Sight": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 101,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Pendant of Total Recall": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 3000,
+  "id": 107,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Plate of Dying Light": {
+  "id": 164,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Power of the Dragon Father": {
+  "bonus": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "id": 134,
+  "parts": [
+   "Dragon Scale Armor",
+   "Crown of Dragontooth",
+   "Necklace of Dragonteeth",
+   "Red Dragon Flame Tongue",
+   "Dragon Scale Shield",
+   "Quiet Eye of the Dragon",
+   "Still Eye of the Dragon",
+   "Dragon Wing Tabard",
+   "Dragonbone Greaves"
+  ],
+  "slots": [
+   "armor",
+   "helm",
+   "neck",
+   "weapon",
+   "shield",
+   "hand",
+   "hand",
+   "cloak",
+   "feet"
+  ]
+ },
+ "Quiet Eye of the Dragon": {
+  "bonus": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 37,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Recanter's Cloak": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 8000,
+  "id": 83,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Red Dragon Flame Tongue": {
+  "bonus": [
+   2,
+   2,
+   0,
+   0
+  ],
+  "cost": 4000,
+  "id": 38,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Rib Cage": {
+  "bonus": [
+   0,
+   0,
+   2,
+   0
+  ],
+  "cost": 3000,
+  "id": 26,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Ring of Conjuring": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 77,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Ring of Infinite Gems": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 110,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Ring of Life": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 95,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Ring of Oblivion": {
+  "id": 158,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Ring of Suppression": {
+  "id": 156,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Ring of Vitality": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 94,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Ring of the Magi": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 139,
+  "parts": [
+   "Ring of Conjuring",
+   "Collar of Conjuring",
+   "Cape of Conjuring"
+  ],
+  "slots": [
+   "hand",
+   "neck",
+   "cloak"
+  ]
+ },
+ "Ring of the Wayfarer": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 69,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Royal Armor of Nix": {
+  "bonus": [
+   0,
+   0,
+   6,
+   0
+  ],
+  "id": 149,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Runes of Imminency": {
+  "id": 152,
+  "slots": [
+   "side"
+  ]
+ },
+ "Sandals of the Saint": {
+  "bonus": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "cost": 8000,
+  "id": 32,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Scales of the Greater Basilisk": {
+  "bonus": [
+   0,
+   0,
+   3,
+   0
+  ],
+  "cost": 4000,
+  "id": 27,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Sea Captain's Hat": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 15000,
+  "id": 123,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Seal of Sunset": {
+  "id": 163,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Sentinel's Shield": {
+  "bonus": [
+   -3,
+   12,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 18,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Shackles of War": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 125,
+  "slots": [
+   "side"
+  ]
+ },
+ "Shaman's Puppet": {
+  "id": 154,
+  "slots": [
+   "side"
+  ]
+ },
+ "Shield of Naval Glory": {
+  "bonus": [
+   0,
+   7,
+   0,
+   0
+  ],
+  "id": 148,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Shield of the Damned": {
+  "bonus": [
+   0,
+   6,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 17,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Shield of the Dwarven Lords": {
+  "bonus": [
+   0,
+   2,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 13,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Shield of the Yawning Dead": {
+  "bonus": [
+   0,
+   3,
+   0,
+   0
+  ],
+  "cost": 3000,
+  "id": 14,
+  "slots": [
+   "shield"
+  ]
+ },
+ "Skull Helmet": {
+  "bonus": [
+   0,
+   0,
+   0,
+   2
+  ],
+  "cost": 3000,
+  "id": 20,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Sleepkeeper": {
+  "id": 165,
+  "slots": [
+   "side"
+  ]
+ },
+ "Speculum": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 52,
+  "slots": [
+   "side"
+  ]
+ },
+ "Spellbinder's Hat": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 30000,
+  "id": 124,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Spellbook": {
+  "id": 0,
+  "slots": []
+ },
+ "Sphere of Permanence": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 7500,
+  "id": 92,
+  "slots": [
+   "side"
+  ]
+ },
+ "Spirit of Oppression": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 84,
+  "slots": [
+   "side"
+  ]
+ },
+ "Spyglass": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 53,
+  "slots": [
+   "side"
+  ]
+ },
+ "Statesman's Medal": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 66,
+  "slots": [
+   "neck"
+  ]
+ },
+ "Statue of Legion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 133,
+  "parts": [
+   "Head of Legion",
+   "Arms of Legion",
+   "Torso of Legion",
+   "Loins of Legion",
+   "Legs of Legion"
+  ],
+  "slots": [
+   "side",
+   "side",
+   "side",
+   "side",
+   "side"
+  ]
+ },
+ "Still Eye of the Dragon": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 45,
+  "slots": [
+   "hand"
+  ]
+ },
+ "Stoic Watchman": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 2000,
+  "id": 64,
+  "slots": [
+   "side"
+  ]
+ },
+ "Surcoat of Counterpoise": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 4000,
+  "id": 58,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Sword of Hellfire": {
+  "bonus": [
+   6,
+   0,
+   0,
+   0
+  ],
+  "cost": 6000,
+  "id": 11,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Sword of Judgement": {
+  "bonus": [
+   5,
+   5,
+   5,
+   5
+  ],
+  "cost": 20000,
+  "id": 35,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Talisman of Mana": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 1000,
+  "id": 74,
+  "slots": [
+   "side"
+  ]
+ },
+ "Targ of the Rampaging Ogre": {
+  "bonus": [
+   0,
+   5,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 16,
+  "slots": [
+   "shield"
+  ]
+ },
+ "The Grail": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 2,
+  "slots": [
+   "inventory"
+  ]
+ },
+ "Thunder Helmet": {
+  "bonus": [
+   0,
+   0,
+   -2,
+   10
+  ],
+  "cost": 10000,
+  "id": 24,
+  "slots": [
+   "helm"
+  ]
+ },
+ "Titan's Cuirass": {
+  "bonus": [
+   0,
+   0,
+   10,
+   -2
+  ],
+  "cost": 10000,
+  "id": 30,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Titan's Gladius": {
+  "bonus": [
+   12,
+   -3,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 12,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Titan's Thunder": {
+  "bonus": [
+   9,
+   9,
+   8,
+   8
+  ],
+  "id": 135,
+  "parts": [
+   "Titan's Gladius",
+   "Thunder Helmet",
+   "Titan's Cuirass",
+   "Sentinel's Shield"
+  ],
+  "slots": [
+   "weapon",
+   "helm",
+   "armor",
+   "shield"
+  ]
+ },
+ "Tome of Air": {
+  "id": 87,
+  "slots": [
+   "side"
+  ],
+  "tome": "air"
+ },
+ "Tome of Earth": {
+  "id": 89,
+  "slots": [
+   "side"
+  ],
+  "tome": "earth"
+ },
+ "Tome of Fire": {
+  "id": 86,
+  "slots": [
+   "side"
+  ],
+  "tome": "fire"
+ },
+ "Tome of Water": {
+  "id": 88,
+  "slots": [
+   "side"
+  ],
+  "tome": "water"
+ },
+ "Torso of Legion": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 5000,
+  "id": 120,
+  "slots": [
+   "side"
+  ]
+ },
+ "Trident of Dominion": {
+  "bonus": [
+   7,
+   0,
+   0,
+   0
+  ],
+  "id": 147,
+  "slots": [
+   "weapon"
+  ]
+ },
+ "Tunic of the Cyclops King": {
+  "bonus": [
+   0,
+   0,
+   4,
+   0
+  ],
+  "cost": 5000,
+  "id": 28,
+  "slots": [
+   "armor"
+  ]
+ },
+ "Vampire's Cowl": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 4000,
+  "id": 55,
+  "slots": [
+   "cloak"
+  ]
+ },
+ "Vial of Dragon Blood": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 20000,
+  "id": 127,
+  "slots": [
+   "side"
+  ]
+ },
+ "Vial of Lifeblood": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "cost": 10000,
+  "id": 96,
+  "slots": [
+   "side"
+  ]
+ },
+ "Wayfarer's Boots": {
+  "id": 151,
+  "slots": [
+   "feet"
+  ]
+ },
+ "Wizard's Well": {
+  "bonus": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "id": 138,
+  "parts": [
+   "Charm of Mana",
+   "Mystic Orb of Mana",
+   "Talisman of Mana"
+  ],
+  "slots": [
+   "side",
+   "side",
+   "side"
+  ]
+ }
+}
